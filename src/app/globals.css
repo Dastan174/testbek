@@ -1,0 +1,35 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  margin: 0 auto;
+  padding: 0 80px;
+  width: 100%;
+  max-width: 1280px;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 400;
+}
+h2 {
+  font-size: 22px;
+  font-weight: 500;
+}
+p,
+span,
+a,
+button {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+}
+button {
+  padding: 9px 15px;
+  border: none;
+  background: yellow;
+  border-radius: 8px;
+  color: rgb(140, 125, 125);
+}
